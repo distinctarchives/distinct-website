@@ -68,7 +68,7 @@ if(k==='about'||k==='contact'){
  const about=home.classList.contains('marquee-home')
   ?`<div class="about-panel"><div class="about-copy">${aboutText}</div><figure class="about-photo"><img src="/about-portrait.svg" alt="Black-and-white portrait of the designer" width="480" height="480" loading="eager" decoding="async"></figure></div>`
   :aboutText;
- const contact=`<h2>Contact</h2><p>For projects, collaborations and enquiries.</p><p><a href="mailto:distinct.archives@gmail.com">distinct.archives@gmail.com</a></p>`;
+ const contact=`<h2>Contact</h2><p>For projects, collaborations and enquiries.</p><p><a href="mailto:hello@distinctarchives.com">hello@distinctarchives.com</a></p>`;
  overprintInner.innerHTML=(k==='about'?about:contact)+`<button type="button" class="overprint-close" id="overprint-close">Close</button>`;
  home.classList.add('overprinting');overprint.classList.add('visible');overprint.setAttribute('aria-hidden','false');
  document.querySelectorAll('[data-go="about"],[data-go="contact"]').forEach(b=>b.classList.toggle('is-current',b.dataset.go===k));
