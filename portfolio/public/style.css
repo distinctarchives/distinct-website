@@ -183,3 +183,29 @@
 }
 
 .foot.xine-foot{border-top:0}
+
+/* Xine: align the existing case elements without changing type sizes. */
+.overlay-content:has(> .xine-foot) > .project-intro {
+  display:block;
+  margin-bottom:clamp(24px,4vw,56px);
+}
+.overlay-content:has(> .xine-foot) > .project-intro h1 {
+  margin-bottom:clamp(14px,2vw,25px);
+}
+.overlay-content:has(> .xine-foot) > .project-intro p {
+  max-width:52ch;
+}
+.overlay-content:has(> .xine-foot) > .hero-media {
+  margin:0 0 clamp(24px,3.5vw,48px);
+}
+.overlay-content:has(> .xine-foot) > .description {
+  max-width:min(720px,58ch);
+  margin:0;
+  line-height:1.4;
+}
+.overlay-content:has(> .xine-foot) > .description p {
+  margin:0 0 .65em;
+}
+.foot.xine-foot {
+  margin-top:clamp(32px,5vw,66px);
+}
