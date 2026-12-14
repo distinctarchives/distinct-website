@@ -2,13 +2,12 @@ const DATA={"projects":[{"slug":"wna","title":"Woodstock New Age","tagline":"Sha
  const cover=p.media.find(m=>m.field==='Featured Image');
  return `<article class="overlay-content xine-project" aria-labelledby="xine-title">
   <header class="xine-heading">
-   <p class="xine-kicker">XP Music Futures / 2024</p>
    <h1 id="xine-title">XCHANGE Xine</h1>
    <p class="xine-deck">A snapshot of the music scenes in Kuwait City, Tunis, Muscat and Riyadh.</p>
   </header>
   <figure class="xine-cover">
    <img src="${encodeURI(cover.src)}" alt="Back cover, spine and front cover of XCHANGE Xine 2024" width="1920" height="1080" decoding="async">
-   <figcaption><span>Back cover / Spine / Front cover</span><a href="${esc(p.external)}" target="_blank" rel="noopener noreferrer">Read the 2024 issue on Issuu ↗</a></figcaption>
+   <figcaption><a href="${esc(p.external)}" target="_blank" rel="noopener noreferrer">Read the 2024 issue on Issuu ↗</a></figcaption>
   </figure>
   <section class="xine-notes" aria-labelledby="xine-role">
    <h2 id="xine-role">Visual direction &amp; layout</h2>
