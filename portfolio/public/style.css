@@ -274,3 +274,35 @@
 @media(max-width:760px){
  .woodstock-flow{width:100%}
 }
+
+/* Nathaniel Earl: cover first, then physical artwork and release materials. */
+.nate-project > .project-intro{
+ display:block;
+ margin-bottom:clamp(24px,4vw,56px);
+}
+.nate-project > .project-intro h1{margin-bottom:clamp(14px,2vw,25px)}
+.nate-project > .project-intro p{max-width:52ch}
+.nate-flow{
+ width:min(86%,1300px);
+ display:grid;
+ gap:clamp(24px,4vw,56px);
+}
+.nate-flow figure{margin:0;min-width:0}
+.nate-flow img,.nate-flow video{display:block;width:100%;height:auto}
+.nate-flow .description{max-width:min(720px,58ch);margin:0;line-height:1.4}
+.nate-opening,.nate-pair{
+ display:grid;
+ gap:clamp(10px,2vw,30px);
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ align-items:start;
+}
+.nate-opening{grid-template-columns:minmax(0,7fr) minmax(0,3fr);align-items:end}
+.nate-promo{width:min(100%,720px)}
+.nate-breakdown a{display:block}
+.nate-breakdown a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.nate-project > .foot{border-top:0;margin-top:clamp(32px,5vw,66px)}
+@media(max-width:760px){
+ .nate-flow{width:100%}
+ .nate-opening{grid-template-columns:minmax(0,1fr)}
+ .nate-opening figure:nth-child(2){width:42%}
+}

@@ -20,8 +20,40 @@ const DATA={"projects":[{"slug":"wna","title":"Woodstock New Age","tagline":"Sha
   <div class="foot"><span>${esc([p.year,p.location].filter(Boolean).join(' · '))}</span><button data-close>Close project</button></div>
  </div>`;
 }
+function renderNathaniel(p){
+ const items=new Map(p.media.map(item=>[item.field,item]));
+ const visual=(field,alt,lazy=true)=>{
+  const item=items.get(field);
+  return item?`<figure>${media({...item,field:alt},lazy)}</figure>`:'';
+ };
+ const detail=items.get('Image 3');
+ const breakdown=detail?`<figure class="nate-breakdown"><a href="${esc(encodeURI(detail.src))}" target="_blank" rel="noopener" aria-label="Open the Nathaniel Earl graphic breakdown full size">${media({...detail,field:'Nathaniel Earl graphic breakdown: wordmark, sun symbol and visual references'})}</a></figure>`:'';
+ return `<div class="overlay-content nate-project">
+  <header class="project-intro"><h1>${esc(p.title)}</h1><p>${esc(p.tagline)}</p></header>
+  <div class="nate-flow">
+   <div class="nate-opening">
+    ${visual('Image 2','What Follows What Remains album cover with a forest scene',false)}
+    ${visual('Image 1','Golden Nathaniel Earl symbol')}
+   </div>
+   <p class="description">${esc(p.info)}</p>
+   ${visual('Image 6','Cassette packaging showing the front, spine and back')}
+   ${breakdown}
+   <div class="nate-pair nate-promo">
+    ${visual('Video 7','Vertical forest teaser for the album')}
+    ${visual('Image 8','Black-and-white release artwork')}
+   </div>
+   ${visual('Featured Image','Piano and projection from the Nathaniel Earl campaign')}
+   <div class="nate-pair">
+    ${visual('Image 4','First Nathaniel Earl merchandise application')}
+    ${visual('Image 5','Second Nathaniel Earl merchandise application')}
+   </div>
+  </div>
+  <div class="foot"><span>${esc([p.year,p.location].filter(Boolean).join(' · '))}</span><button data-close>Close project</button></div>
+ </div>`;
+}
 function renderProject(p){
  if(p.slug==='wna')return renderWoodstock(p);
+ if(p.slug==='nate')return renderNathaniel(p);
  const isXine=p.slug==='xine';
  const m=p.media.filter(x=>x.field!=='Thumbnail Image');
  const featured=m.shift()||{kind:'image',src:p.thumb,field:p.title};
