@@ -9,6 +9,16 @@ const DATA={"projects":[{"slug":"wna","title":"Woodstock New Age","tagline":"Sha
  const breakdownField=breakdownFields[p.slug];
  let blocks=`<figure class="hero-media">${media(featured,false)}</figure>`;
  if(isXine){
+  blocks+=`<div class="xine-spreads">
+<figure class="xine-spread" aria-label="Hamdi Ryder">
+<a href="Distinct_Framer_Media/xine/hamdi-left.png" target="_blank" rel="noopener" aria-label="Open full size: Hamdi Ryder feature opener: red collage and headline"><img src="Distinct_Framer_Media/xine/hamdi-left.png" alt="Hamdi Ryder feature opener: red collage and headline" width="705" height="1000" loading="lazy" decoding="async"></a>
+<a href="Distinct_Framer_Media/xine/hamdi-right.png" target="_blank" rel="noopener" aria-label="Open full size: Hamdi Ryder feature continuation: black spiral artwork and text"><img src="Distinct_Framer_Media/xine/hamdi-right.png" alt="Hamdi Ryder feature continuation: black spiral artwork and text" width="705" height="1000" loading="lazy" decoding="async"></a>
+</figure>
+<figure class="xine-spread" aria-label="Oman’s Journey to Musical Recognition">
+<a href="Distinct_Framer_Media/xine/oman-left.png" target="_blank" rel="noopener" aria-label="Open full size: Oman’s Journey to Musical Recognition: opening page"><img src="Distinct_Framer_Media/xine/oman-left.png" alt="Oman’s Journey to Musical Recognition: opening page" width="705" height="1000" loading="lazy" decoding="async"></a>
+<a href="Distinct_Framer_Media/xine/oman-right.png" target="_blank" rel="noopener" aria-label="Open full size: Oman’s Journey to Musical Recognition: continuation with orange flowers"><img src="Distinct_Framer_Media/xine/oman-right.png" alt="Oman’s Journey to Musical Recognition: continuation with orange flowers" width="705" height="1000" loading="lazy" decoding="async"></a>
+</figure>
+</div>`;
   blocks+=`<div class="description"><p>I proposed the visual direction and used mixed media to give the zine a scrapbook feel, with a clear grid to keep it easy to read. I also delivered the final print files.</p>
   <a href="${esc(p.external)}" target="_blank" rel="noopener noreferrer">Read the 2024 issue on Issuu ↗</a></div>`;
  }else if(p.info)blocks+=`<p class="description">${esc(p.info)}</p>`;

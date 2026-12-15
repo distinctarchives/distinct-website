@@ -209,3 +209,20 @@
 .foot.xine-foot {
   margin-top:clamp(32px,5vw,66px);
 }
+
+/* Xine interiors: keep facing pages together and aligned with the cover. */
+.xine-spreads {
+  display:grid;
+  gap:clamp(22px,3.5vw,48px);
+  width:min(86%,1300px);
+  margin:0 0 clamp(24px,3.5vw,48px);
+}
+.xine-spread {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  margin:0;
+}
+.xine-spread a {display:block}
+.xine-spread a:focus-visible {position:relative;z-index:1;outline:2px solid currentColor}
+.xine-spread img {display:block;width:100%;height:auto}
+@media(max-width:760px){.xine-spreads{width:100%}}
