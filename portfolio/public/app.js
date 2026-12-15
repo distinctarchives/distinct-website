@@ -49,9 +49,38 @@ function renderNathaniel(p){
   <div class="foot"><span>${esc([p.year,p.location].filter(Boolean).join(' · '))}</span><button data-close>Close project</button></div>
  </div>`;
 }
+function renderPackagingOrLookbook(p){
+ const isNaif=p.slug==='naif';
+ const assets=new Map(p.media.map(item=>[item.field,item]));
+ const visual=(field,alt,lazy=true,cls='')=>{
+  const item=assets.get(field);
+  return item?`<figure${cls?` class="${cls}"`:''}>${media({...item,field:alt},lazy)}</figure>`:'';
+ };
+ const pair=(a,b,variant='')=>`<div class="case-pair${variant?' '+variant:''}">${a}${b}</div>`;
+ const overview=`<p class="description">${esc(p.info)}</p>`;
+ const detail=assets.get('Image 3');
+ const breakdown=detail?`<figure class="case-breakdown"><a href="${esc(encodeURI(detail.src))}" target="_blank" rel="noopener" aria-label="Open Naïf logo breakdown full size">${media({...detail,field:'Naïf logo breakdown with sustainability, sharpness and boldness callouts'})}</a></figure>`:'';
+ const blocks=isNaif?
+  `${pair(visual('Image 2','Naïf streetwear campaign in yellow and blue',false),visual('Image 1','Naïf campaign collage with city and forest imagery',false),'naif-campaign')}
+   ${overview}
+   ${pair(visual('Image 4','Naïf black print application'),visual('Image 5','Naïf graphic tee'))}
+   ${visual('Featured Video','Naïf rotating black-and-white logo',true,'case-motion')}
+   ${breakdown}`:
+  `${visual('Featured Image','Rosmarino Kombucha packaging with pink box',false)}
+   ${overview}
+   ${visual('Image 1','Curcuma and thé oolong Kombucha label designs')}
+   ${visual('Image 2','Rosmarino and karkadé Kombucha label designs')}
+   ${visual('Video 6','Kombucha pop-up and wordmark',true,'case-motion')}`;
+ return `<div class="overlay-content gallery-project">
+  <header class="project-intro"><h1>${esc(p.title)}</h1><p>${esc(p.tagline)}</p></header>
+  <div class="case-gallery">${blocks}</div>
+  <div class="foot"><span>${esc([p.year,p.location].filter(Boolean).join(' · '))}</span><button data-close>Close project</button></div>
+ </div>`;
+}
 function renderProject(p){
  if(p.slug==='wna')return renderWoodstock(p);
  if(p.slug==='nate')return renderNathaniel(p);
+ if(p.slug==='naif'||p.slug==='kombucha')return renderPackagingOrLookbook(p);
  const isXine=p.slug==='xine';
  const m=p.media.filter(x=>x.field!=='Thumbnail Image');
  const featured=m.shift()||{kind:'image',src:p.thumb,field:p.title};
