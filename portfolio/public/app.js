@@ -60,20 +60,23 @@ function renderPackagingOrLookbook(p){
  const overview=`<p class="description">${esc(p.info)}</p>`;
  const detail=assets.get('Image 3');
  const breakdown=detail?`<figure class="case-breakdown"><a href="${esc(encodeURI(detail.src))}" target="_blank" rel="noopener" aria-label="Open Naïf logo breakdown full size">${media({...detail,field:'Naïf logo breakdown with sustainability, sharpness and boldness callouts'})}</a></figure>`:'';
+ const openingVideo=isNaif?assets.get('Featured Video'):null;
+ const opening=openingVideo?`<figure class="naif-opening">
+  <video src="${esc(encodeURI(openingVideo.src))}" muted loop playsinline controls preload="metadata" aria-label="Naïf rotating black-and-white logo" data-opening-backdrop></video>
+ </figure>`:'';
  const blocks=isNaif?
   `${pair(visual('Image 2','Naïf streetwear campaign in yellow and blue',false),visual('Image 1','Naïf campaign collage with city and forest imagery',false),'naif-campaign')}
    ${overview}
    ${pair(visual('Image 4','Naïf black print application'),visual('Image 5','Naïf graphic tee'))}
-   ${visual('Featured Video','Naïf rotating black-and-white logo',true,'case-motion')}
    ${breakdown}`:
   `${visual('Featured Image','Rosmarino Kombucha packaging with pink box',false)}
    ${overview}
    ${visual('Image 1','Curcuma and thé oolong Kombucha label designs')}
    ${visual('Image 2','Rosmarino and karkadé Kombucha label designs')}
    ${visual('Video 6','Kombucha pop-up and wordmark',true,'case-motion')}`;
- return `<div class="overlay-content gallery-project">
+ return `<div class="overlay-content gallery-project${opening?' naif-opening-project':''}">
   <header class="project-intro"><h1>${esc(p.title)}</h1><p>${esc(p.tagline)}</p></header>
-  <div class="case-gallery">${blocks}</div>
+  ${opening}<div class="case-gallery">${blocks}</div>
   <div class="foot"><span>${esc([p.year,p.location].filter(Boolean).join(' · '))}</span><button data-close>Close project</button></div>
  </div>`;
 }
@@ -127,6 +130,7 @@ function stopProjectVideos(){
 function startProjectVideos(){
  const videos=Array.from(body.querySelectorAll('video'));
  if(!videos.length)return;
+ const autoVideos=videos.filter(video=>!video.hasAttribute('data-opening-backdrop')||!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
  const play=video=>{
   video.muted=true;
   video.defaultMuted=true;
@@ -143,8 +147,8 @@ function startProjectVideos(){
     }else entry.target.pause();
    }
   },{root:overlay,rootMargin:'100px 0px',threshold:0.05});
-  videos.forEach(video=>projectVideoObserver.observe(video));
- }else videos.forEach(play);
+  autoVideos.forEach(video=>projectVideoObserver.observe(video));
+ }else autoVideos.forEach(play);
 }
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden){

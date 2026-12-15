@@ -315,3 +315,21 @@
  .nate-flow,.case-gallery{width:100%}
  .case-pair.naif-campaign{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Naïf: a browser-width motion backdrop for the opening, then the shared case grid. */
+.naif-opening-project{--naif-gutter:clamp(19px,5vw,94px)}
+.naif-opening-project .naif-opening{
+ margin:0 calc(-1 * var(--naif-gutter)) clamp(24px,4vw,56px);
+ background:#0b0a0d;
+}
+.naif-opening video{
+ display:block;
+ width:100%;
+ height:auto;
+ max-height:72svh;
+ object-fit:contain;
+}
+@media(max-width:760px){
+ .naif-opening-project{--naif-gutter:18px}
+ .naif-opening video{max-height:60svh}
+}
