@@ -226,3 +226,37 @@
 .xine-spread a:focus-visible {position:relative;z-index:1;outline:2px solid currentColor}
 .xine-spread img {display:block;width:100%;height:auto}
 @media(max-width:760px){.xine-spreads{width:100%}}
+
+/* Woodstock: one aligned column, with paired campaign and merchandise artwork. */
+.woodstock-project > .project-intro{
+ display:block;
+ margin-bottom:clamp(24px,4vw,56px);
+}
+.woodstock-project > .project-intro h1{margin-bottom:clamp(14px,2vw,25px)}
+.woodstock-project > .project-intro p{max-width:52ch}
+.woodstock-flow{
+ width:min(86%,1300px);
+ display:grid;
+ gap:clamp(24px,4vw,56px);
+}
+.woodstock-flow figure{margin:0;min-width:0}
+.woodstock-flow img,.woodstock-flow video{display:block;width:100%;height:auto}
+.woodstock-flow .description{
+ max-width:min(720px,58ch);
+ margin:0;
+ line-height:1.4;
+}
+.woodstock-pair{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ align-items:start;
+ gap:clamp(8px,1.5vw,24px);
+}
+.woodstock-flow .woodstock-wordmark{width:min(100%,520px)}
+.woodstock-project > .foot{
+ border-top:0;
+ margin-top:clamp(32px,5vw,66px);
+}
+@media(max-width:760px){
+ .woodstock-flow{width:100%}
+}
