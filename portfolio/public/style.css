@@ -252,6 +252,20 @@
  align-items:start;
  gap:clamp(8px,1.5vw,24px);
 }
+/* Crop the presentation mat (58px left/right, 244px top, 235px bottom).
+   Keep the original collage asset and every pixel of the artwork. */
+.woodstock-flow .woodstock-opening{
+ position:relative;
+ aspect-ratio:1804 / 601;
+ overflow:hidden;
+}
+.woodstock-flow .woodstock-opening img{
+ position:absolute;
+ top:-40.59900166%;
+ left:-3.21507761%;
+ width:106.43015521%;
+ max-width:none;
+}
 .woodstock-flow .woodstock-wordmark{width:min(100%,520px)}
 .woodstock-project > .foot{
  border-top:0;
