@@ -10,6 +10,10 @@ const DATA={"projects":[{"slug":"wna","title":"Woodstock New Age","tagline":"Sha
   <div class="woodstock-flow">
    ${visual('Image 9','Woodstock New Age festival crowd collage',false,'woodstock-opening')}
    <p class="description">${esc(p.info)}</p>
+   <div class="woodstock-process">
+    <figure><video class="woodstock-process-video" src="Distinct_Framer_Media/wna/collage-process.mp4" poster="Distinct_Framer_Media/wna/collage-process-poster.jpg" width="432" height="768" controls playsinline preload="none" data-play-on-demand aria-label="Hand-painting a cut-out photograph for the Woodstock collage"></video></figure>
+    <figure><img src="Distinct_Framer_Media/wna/collage-process-detail.jpg" width="422" height="345" alt="The painted photograph in the finished Woodstock festival collage" loading="lazy" decoding="async"></figure>
+   </div>
    ${pair(visual('Image 1','Sunflower festival lineup poster'),visual('Image 2','Sunflower spiral campaign poster'))}
    ${visual('Featured Video','Woodstock New Age wordmark animation',true,'woodstock-wordmark')}
    ${visual('Image 6','Seaside festival campaign collage')}
@@ -130,7 +134,7 @@ function stopProjectVideos(){
 function startProjectVideos(){
  const videos=Array.from(body.querySelectorAll('video'));
  if(!videos.length)return;
- const autoVideos=videos.filter(video=>!video.hasAttribute('data-opening-backdrop')||!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+ const autoVideos=videos.filter(video=>!video.hasAttribute('data-play-on-demand')&&(!video.hasAttribute('data-opening-backdrop')||!window.matchMedia('(prefers-reduced-motion: reduce)').matches));
  const play=video=>{
   video.muted=true;
   video.defaultMuted=true;

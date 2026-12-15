@@ -333,3 +333,22 @@
  .naif-opening-project{--naif-gutter:18px}
  .naif-opening video{max-height:60svh}
 }
+
+/* Woodstock: the making-of clip beside the same fragment in the final collage. */
+.woodstock-flow .woodstock-process{
+ display:grid;
+ width:min(100%,760px);
+ grid-template-columns:minmax(0, 2fr) minmax(0, 3fr);
+ gap:clamp(16px,2.5vw,36px);
+ align-items:center;
+}
+.woodstock-flow .woodstock-process-video{
+ width:100%;
+ height:auto;
+ aspect-ratio:9 / 16;
+}
+.woodstock-flow .woodstock-process img{width:100%;height:auto}
+@media(max-width:600px){
+ .woodstock-flow .woodstock-process{grid-template-columns:minmax(0,1fr)}
+ .woodstock-flow .woodstock-process-video{width:min(100%,290px)}
+}
