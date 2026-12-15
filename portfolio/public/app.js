@@ -31,13 +31,11 @@ function renderNathaniel(p){
  return `<div class="overlay-content nate-project">
   <header class="project-intro"><h1>${esc(p.title)}</h1><p>${esc(p.tagline)}</p></header>
   <div class="nate-flow">
-   <div class="nate-opening">
-    ${visual('Image 2','What Follows What Remains album cover with a forest scene',false)}
-    ${visual('Image 1','Golden Nathaniel Earl symbol')}
-   </div>
+   <div class="nate-cover">${visual('Image 2','What Follows What Remains album cover with a forest scene',false)}</div>
    <p class="description">${esc(p.info)}</p>
    ${visual('Image 6','Cassette packaging showing the front, spine and back')}
    ${breakdown}
+   <div class="nate-symbol">${visual('Image 1','Golden Nathaniel Earl symbol')}</div>
    <div class="nate-pair nate-promo">
     ${visual('Video 7','Vertical forest teaser for the album')}
     ${visual('Image 8','Black-and-white release artwork')}
