@@ -11,7 +11,8 @@ const DATA={"projects":[{"slug":"wna","title":"Woodstock New Age","tagline":"Sha
    ${visual('Image 9','Woodstock New Age festival crowd collage',false,'woodstock-opening')}
    <div class="description woodstock-copy">
     <p>For the 2025 edition, I made hand-painted collages and designed the festival’s print and social campaign. The festival drew around 1,500 people.</p>
-    <p>For 2026, I worked on the rebrand and designed the festival website.</p>
+    <p>For the 2026 edition, cut-out spirals became part of the new identity. I also designed the festival website.</p>
+    <p>For Woodstock New Age Records, I designed an Instagram layout for announcing recorded DJ sets.</p>
    </div>
    <div class="woodstock-process">
     <figure><video class="woodstock-process-video" src="Distinct_Framer_Media/wna/collage-process.mp4" poster="Distinct_Framer_Media/wna/collage-process-poster.jpg" width="432" height="768" controls playsinline preload="none" data-play-on-demand aria-label="Hand-painting a cut-out photograph for the Woodstock collage"></video></figure>
