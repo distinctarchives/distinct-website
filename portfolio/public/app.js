@@ -9,7 +9,10 @@ const DATA={"projects":[{"slug":"wna","title":"Woodstock New Age","tagline":"Sha
   <header class="project-intro"><h1>${esc(p.title)}</h1><p>${esc(p.tagline)}</p></header>
   <div class="woodstock-flow">
    ${visual('Image 9','Woodstock New Age festival crowd collage',false,'woodstock-opening')}
-   <p class="description">${esc(p.info)}</p>
+   <div class="description woodstock-copy">
+    <p>For the 2025 edition, I made hand-painted collages and designed the festival’s print and social campaign. The festival drew around 1,500 people.</p>
+    <p>For 2026, I worked on the rebrand and designed the festival website.</p>
+   </div>
    <div class="woodstock-process">
     <figure><video class="woodstock-process-video" src="Distinct_Framer_Media/wna/collage-process.mp4" poster="Distinct_Framer_Media/wna/collage-process-poster.jpg" width="432" height="768" controls playsinline preload="none" data-play-on-demand aria-label="Hand-painting a cut-out photograph for the Woodstock collage"></video></figure>
     <figure><img src="Distinct_Framer_Media/wna/collage-process-detail.jpg" width="422" height="345" alt="The painted photograph in the finished Woodstock festival collage" loading="lazy" decoding="async"></figure>

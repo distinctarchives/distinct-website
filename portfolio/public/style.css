@@ -352,3 +352,14 @@
  .woodstock-flow .woodstock-process{grid-template-columns:minmax(0,1fr)}
  .woodstock-flow .woodstock-process-video{width:min(100%,290px)}
 }
+
+/* Woodstock: readable body copy and no text bleed under the sticky controls. */
+.overlay.open:has(.woodstock-project) > .overlay-top{background:#fff}
+.woodstock-flow .woodstock-copy{
+ max-width:min(100%,61ch);
+ font-size:clamp(16px,1.45vw,20px);
+ line-height:1.5;
+ letter-spacing:normal;
+}
+.woodstock-copy p{margin:0}
+.woodstock-copy p+p{margin-top:.65em}
