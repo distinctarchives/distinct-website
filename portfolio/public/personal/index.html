@@ -11,9 +11,10 @@
 <style>
 body.personal-page{overflow:visible;height:auto}
 .personal-nav{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:17px clamp(19px,3.5vw,65px);font-size:14px}
-.personal-intro{margin-bottom:clamp(55px,8vw,110px)}
+.personal-intro{margin-bottom:clamp(44px,5vw,78px)}
 .personal-intro h1{font-size:clamp(43px,9vw,142px)}
-.personal-index{margin-top:22px;display:flex;flex-wrap:wrap;gap:.5em 1.35em;font-size:14px}
+.personal-statement{max-width:54ch;margin:clamp(12px,2vw,22px) 0 0;font-size:clamp(15px,1.5vw,19px);line-height:1.45}
+.personal-index{margin-top:18px;display:flex;flex-wrap:wrap;gap:.5em 1.35em;font-size:14px}
 .personal-flow{width:min(86%,1300px);display:grid;gap:clamp(68px,11vw,150px)}
 .personal-series{scroll-margin-top:24px;min-width:0}
 .personal-series h2{font-size:clamp(26px,4vw,54px);margin:0 0 .16em}
@@ -21,8 +22,11 @@ body.personal-page{overflow:visible;height:auto}
 .personal-series figure{margin:0;min-width:0}
 .personal-series img{display:block;width:100%;height:auto}
 .personal-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.5vw,23px);align-items:start}
+.personal-photo-series{scroll-margin-top:24px;margin-bottom:clamp(36px,5vw,72px)}
+.personal-photo-series h3{font-size:clamp(20px,2.25vw,32px);margin:0 0 .25em}
 .personal-errands figure+figure{width:68%;margin-top:clamp(12px,2vw,29px)}
-.personal-alter figure{width:min(100%,880px)}
+.personal-alter h2{font-size:clamp(20px,2.25vw,32px)}
+.personal-alter figure{width:min(100%,700px)}
 .personal-manifestations .personal-pair{margin-top:clamp(10px,1.5vw,23px)}
 .personal-source{font-size:14px;margin:clamp(12px,2vw,24px) 0 0}
 .personal-pin-work h2{margin-bottom:clamp(16px,2.7vw,32px)}
@@ -36,31 +40,21 @@ body.personal-page{overflow:visible;height:auto}
 <nav class="personal-nav" aria-label="Site navigation"><a href="/">Distinct Archives</a><a href="/">Selected work</a></nav>
 <main class="overlay-content">
 <header class="personal-intro"><h1>Personal Work</h1>
-<nav class="personal-index" aria-label="Personal series"><a href="#collage-book">Collage Book</a><a href="#errands-in-downtown">Errands in Downtown</a><a href="#alter">Alter</a><a href="#manifestations-of-the-souls">Manifestations of the Souls</a><a href="#photography">Photography</a><a href="#photo-and-type">Photo &amp; Type</a></nav>
+<p class="personal-statement">I use collage and photography to give shape to things I’m thinking about, using old printed material and things I make and scan myself.</p>
+<nav class="personal-index" aria-label="Personal work index"><a href="#collage-book">Collage Book</a><a href="#manifestations-of-the-souls">Manifestations of the Souls</a><a href="#photography">Photography</a><a href="#photo-and-type">Photo &amp; Type</a></nav>
 </header>
 <div class="personal-flow">
 <section class="personal-series" id="collage-book" aria-labelledby="collage-title">
 <h2 id="collage-title">Collage Book</h2>
-<p class="personal-caption">Two pages from an ongoing collage diary. Materials include work from Bachir Tayachi and pages from secondhand books.</p>
+<p class="personal-caption">I keep a collage diary to give a jumble of thoughts some shape. These two pages use materials from Bachir Tayachi and secondhand books.</p>
 <div class="personal-pair">
 <figure><img src="/personal/collage-book-01.jpg" width="1440" height="1800" alt="First mixed-media page from the collage book" decoding="async"></figure>
 <figure><img src="/personal/collage-book-02.jpg" width="1440" height="1800" alt="Second mixed-media page from the collage book" decoding="async"></figure>
 </div>
 </section>
-<section class="personal-series personal-errands" id="errands-in-downtown" aria-labelledby="errands-title">
-<h2 id="errands-title">Errands in Downtown</h2>
-<p class="personal-caption">Two photographs of everyday details in downtown Tunis.</p>
-<figure><img src="/personal/errands-in-downtown-01.jpg" width="1800" height="1013" alt="First street photograph from Errands in Downtown, Tunis" loading="lazy" decoding="async"></figure>
-<figure><img src="/personal/errands-in-downtown-02.jpg" width="1800" height="1013" alt="Second street photograph from Errands in Downtown, Tunis" loading="lazy" decoding="async"></figure>
-</section>
-<section class="personal-series personal-alter" id="alter" aria-labelledby="alter-title">
-<h2 id="alter-title">Alter</h2>
-<p class="personal-caption">One work from the black-and-white series.</p>
-<figure><img src="/personal/alter-01.jpg" width="1800" height="1350" alt="Black-and-white work from Alter" loading="lazy" decoding="async"></figure>
-</section>
 <section class="personal-series personal-manifestations" id="manifestations-of-the-souls" aria-labelledby="manifestations-title">
 <h2 id="manifestations-title">Manifestations of the Souls</h2>
-<p class="personal-caption">An ongoing series on how dreams and fears shape the human form. Made with help from <a href="https://www.instagram.com/nourrekik7/">@nourrekik7</a>.</p>
+<p class="personal-caption">I’m working with posture and gesture to explore how dreams and fears shape the human form. This is an ongoing series. Made with help from <a href="https://www.instagram.com/nourrekik7/">@nourrekik7</a>.</p>
 <figure><img src="/personal/manifestations-of-the-souls-01.jpg" width="1800" height="1200" alt="A figure seated among rocks beside the water" loading="lazy" decoding="async"></figure>
 <div class="personal-pair">
 <figure><img src="/personal/manifestations-of-the-souls-02.jpg" width="1800" height="1200" alt="A black-and-white silhouette with arms raised" loading="lazy" decoding="async"></figure>
@@ -70,6 +64,12 @@ body.personal-page{overflow:visible;height:auto}
 </section>
 <section class="personal-series personal-pin-work" id="photography" aria-labelledby="photography-title">
 <h2 id="photography-title">Photography</h2>
+<div class="personal-photo-series personal-errands" id="errands-in-downtown" aria-labelledby="errands-title">
+<h3 id="errands-title">Errands in Downtown</h3>
+<p class="personal-caption">Two photographs of everyday details in downtown Tunis.</p>
+<figure><img src="/personal/errands-in-downtown-01.jpg" width="1800" height="1013" alt="First street photograph from Errands in Downtown, Tunis" loading="lazy" decoding="async"></figure>
+<figure><img src="/personal/errands-in-downtown-02.jpg" width="1800" height="1013" alt="Second street photograph from Errands in Downtown, Tunis" loading="lazy" decoding="async"></figure>
+</div>
 <div class="personal-pair personal-photo-pair">
 <figure><img src="/personal/evening-at-the-beach.webp" width="1600" height="1066" alt="Silhouettes gather on a dark beach against distant lights." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/827677237814870437/">Out-of-focus Evening at the Beach</a></figcaption></figure>
 <figure><img src="/personal/roots.webp" width="1280" height="1280" alt="Two figures look over a black-and-white landscape under a small moon." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/827677237814193894/">Roots on the iPhone 12</a></figcaption></figure>
@@ -81,6 +81,11 @@ body.personal-page{overflow:visible;height:auto}
 <figure><img src="/personal/unknown-protagonists.webp" width="1280" height="1600" alt="White display type frames a person in a sun hat against a blue sky." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/827677237815788201/">Unknown Protagonists</a></figcaption></figure>
 <figure><img src="/personal/the-promise.webp" width="1280" height="1600" alt="A red strip reading “Peace Outside Wars Inside” crosses a black-and-white photograph." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/336573772178851400/">The Promise</a></figcaption></figure>
 </div>
+</section>
+<section class="personal-series personal-alter" id="alter" aria-labelledby="alter-title">
+<h2 id="alter-title">Alter</h2>
+<p class="personal-caption">One work from the black-and-white series.</p>
+<figure><img src="/personal/alter-01.jpg" width="1800" height="1350" alt="Black-and-white work from Alter" loading="lazy" decoding="async"></figure>
 </section>
 </div>
 </main>
