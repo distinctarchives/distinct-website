@@ -11,25 +11,28 @@
 <style>
 body.personal-page{overflow:visible;height:auto}
 .personal-nav{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:17px clamp(19px,3.5vw,65px);font-size:14px}
-.personal-intro{margin-bottom:clamp(44px,5vw,78px)}
-.personal-intro h1{font-size:clamp(43px,9vw,142px)}
-.personal-statement{max-width:54ch;margin:clamp(12px,2vw,22px) 0 0;font-size:clamp(15px,1.5vw,19px);line-height:1.45}
+.personal-intro{margin-bottom:clamp(36px,4.5vw,64px)}
+.personal-intro h1{font-size:clamp(34px,6vw,76px)}
+.personal-statement{max-width:63ch;margin:14px 0 0;font-size:clamp(14px,1.1vw,16px);line-height:1.5}
+.personal-statement p{margin:0}
+.personal-statement p+p{margin-top:.65em}
 .personal-index{margin-top:18px;display:flex;flex-wrap:wrap;gap:.5em 1.35em;font-size:14px}
 .personal-flow{width:min(86%,1300px);display:grid;gap:clamp(68px,11vw,150px)}
 .personal-series{scroll-margin-top:24px;min-width:0}
-.personal-series h2{font-size:clamp(26px,4vw,54px);margin:0 0 .16em}
-.personal-caption{font-size:clamp(14px,1.25vw,17px);line-height:1.4;max-width:60ch;margin:0 0 clamp(18px,3vw,33px)}
+.personal-series h2{font-size:clamp(22px,2.9vw,36px);margin:0}
+.personal-caption{font-size:clamp(13px,1.05vw,15px);line-height:1.45;max-width:64ch;margin:0 0 clamp(14px,2vw,24px)}
 .personal-series figure{margin:0;min-width:0}
 .personal-series img{display:block;width:100%;height:auto}
 .personal-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.5vw,23px);align-items:start}
 .personal-photo-series{scroll-margin-top:24px;margin-bottom:clamp(36px,5vw,72px)}
-.personal-photo-series h3{font-size:clamp(20px,2.25vw,32px);margin:0 0 .25em}
+.personal-photo-series h3{font-size:clamp(18px,1.8vw,24px);margin:0}
 .personal-errands figure+figure{width:68%;margin-top:clamp(12px,2vw,29px)}
-.personal-alter h2{font-size:clamp(20px,2.25vw,32px)}
+.personal-alter h2{font-size:clamp(18px,1.8vw,24px)}
 .personal-alter figure{width:min(100%,700px)}
 .personal-manifestations .personal-pair{margin-top:clamp(10px,1.5vw,23px)}
-.personal-source{font-size:14px;margin:clamp(12px,2vw,24px) 0 0}
-.personal-pin-work h2{margin-bottom:clamp(16px,2.7vw,32px)}
+.personal-project-heading{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:14px;row-gap:4px;margin:0 0 10px}
+.personal-project-links{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;font-size:13px;line-height:1.45}
+.personal-pin-work>.personal-project-heading{margin-bottom:clamp(14px,2vw,26px)}
 .personal-pin-work figcaption{font-size:14px;line-height:1.4;margin-top:8px}
 .personal-photo-pair{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
 @media(max-width:760px){.personal-nav{padding:14px 18px}.personal-flow{width:100%}}
@@ -40,12 +43,15 @@ body.personal-page{overflow:visible;height:auto}
 <nav class="personal-nav" aria-label="Site navigation"><a href="/">Distinct Archives</a><a href="/">Selected work</a></nav>
 <main class="overlay-content">
 <header class="personal-intro"><h1>Personal Work</h1>
-<p class="personal-statement">I use collage and photography to give shape to things I’m thinking about, using old printed material and things I make and scan myself.</p>
+<div class="personal-statement">
+<p>I use collage and photography to give shape to the things that pass through my head, using old printed materials, digital assets, and things I make myself.</p>
+<p>I’m a self-taught designer. What drew me to design was a love of ordered disorder and of images with a subtle message underneath. That still shapes my photography and collages. For me, mastering a medium is about expressing what’s inside truthfully, not making the medium itself perfect.</p>
+</div>
 <nav class="personal-index" aria-label="Personal work index"><a href="#collage-book">Collage Book</a><a href="#manifestations-of-the-souls">Manifestations of the Souls</a><a href="#photography">Photography</a><a href="#photo-and-type">Photo &amp; Type</a></nav>
 </header>
 <div class="personal-flow">
 <section class="personal-series" id="collage-book" aria-labelledby="collage-title">
-<h2 id="collage-title">Collage Book</h2>
+<div class="personal-project-heading"><h2 id="collage-title">Collage Book</h2><span class="personal-project-links"><a href="#collage-book" aria-label="Direct link to Collage Book">Direct link</a><a href="https://www.instagram.com/p/Dgz82kDDfJA/" aria-label="See Collage Book on Instagram">Instagram</a></span></div>
 <p class="personal-caption">I keep a collage diary to give a jumble of thoughts some shape. These two pages use materials from Bachir Tayachi and secondhand books.</p>
 <div class="personal-pair">
 <figure><img src="/personal/collage-book-01.jpg" width="1440" height="1800" alt="First mixed-media page from the collage book" decoding="async"></figure>
@@ -53,19 +59,18 @@ body.personal-page{overflow:visible;height:auto}
 </div>
 </section>
 <section class="personal-series personal-manifestations" id="manifestations-of-the-souls" aria-labelledby="manifestations-title">
-<h2 id="manifestations-title">Manifestations of the Souls</h2>
+<div class="personal-project-heading"><h2 id="manifestations-title">Manifestations of the Souls</h2><span class="personal-project-links"><a href="#manifestations-of-the-souls" aria-label="Direct link to Manifestations of the Souls">Direct link</a><a href="https://www.instagram.com/p/DeHtwieDW6H/" aria-label="See Manifestations of the Souls on Instagram">Instagram</a></span></div>
 <p class="personal-caption">I’m working with posture and gesture to explore how dreams and fears shape the human form. This is an ongoing series. Made with help from <a href="https://www.instagram.com/nourrekik7/">@nourrekik7</a>.</p>
 <figure><img src="/personal/manifestations-of-the-souls-01.jpg" width="1800" height="1200" alt="A figure seated among rocks beside the water" loading="lazy" decoding="async"></figure>
 <div class="personal-pair">
 <figure><img src="/personal/manifestations-of-the-souls-02.jpg" width="1800" height="1200" alt="A black-and-white silhouette with arms raised" loading="lazy" decoding="async"></figure>
 <figure><img src="/personal/manifestations-of-the-souls-03.jpg" width="1800" height="1200" alt="A black-and-white portrait with both hands raised to the face" loading="lazy" decoding="async"></figure>
 </div>
-<p class="personal-source"><a href="https://www.instagram.com/p/DeHtwieDW6H/">See the original post on Instagram</a></p>
 </section>
 <section class="personal-series personal-pin-work" id="photography" aria-labelledby="photography-title">
-<h2 id="photography-title">Photography</h2>
+<div class="personal-project-heading"><h2 id="photography-title">Photography</h2><span class="personal-project-links"><a href="#photography" aria-label="Direct link to Photography">Direct link</a></span></div>
 <div class="personal-photo-series personal-errands" id="errands-in-downtown" aria-labelledby="errands-title">
-<h3 id="errands-title">Errands in Downtown</h3>
+<div class="personal-project-heading"><h3 id="errands-title">Errands in Downtown</h3><span class="personal-project-links"><a href="#errands-in-downtown" aria-label="Direct link to Errands in Downtown">Direct link</a><a href="https://www.instagram.com/p/DePfhGyjSa9/" aria-label="See Errands in Downtown on Instagram">Instagram</a></span></div>
 <p class="personal-caption">Two photographs of everyday details in downtown Tunis.</p>
 <figure><img src="/personal/errands-in-downtown-01.jpg" width="1800" height="1013" alt="First street photograph from Errands in Downtown, Tunis" loading="lazy" decoding="async"></figure>
 <figure><img src="/personal/errands-in-downtown-02.jpg" width="1800" height="1013" alt="Second street photograph from Errands in Downtown, Tunis" loading="lazy" decoding="async"></figure>
@@ -76,14 +81,14 @@ body.personal-page{overflow:visible;height:auto}
 </div>
 </section>
 <section class="personal-series personal-pin-work" id="photo-and-type" aria-labelledby="photo-and-type-title">
-<h2 id="photo-and-type-title">Photo &amp; Type</h2>
+<div class="personal-project-heading"><h2 id="photo-and-type-title">Photo &amp; Type</h2><span class="personal-project-links"><a href="#photo-and-type" aria-label="Direct link to Photo &amp; Type">Direct link</a></span></div>
 <div class="personal-pair ">
 <figure><img src="/personal/unknown-protagonists.webp" width="1280" height="1600" alt="White display type frames a person in a sun hat against a blue sky." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/827677237815788201/">Unknown Protagonists</a></figcaption></figure>
 <figure><img src="/personal/the-promise.webp" width="1280" height="1600" alt="A red strip reading “Peace Outside Wars Inside” crosses a black-and-white photograph." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/336573772178851400/">The Promise</a></figcaption></figure>
 </div>
 </section>
 <section class="personal-series personal-alter" id="alter" aria-labelledby="alter-title">
-<h2 id="alter-title">Alter</h2>
+<div class="personal-project-heading"><h2 id="alter-title">Alter</h2><span class="personal-project-links"><a href="#alter" aria-label="Direct link to Alter">Direct link</a><a href="https://www.instagram.com/p/Dgk2CmyDZbE/" aria-label="See Alter on Instagram">Instagram</a></span></div>
 <p class="personal-caption">One work from the black-and-white series.</p>
 <figure><img src="/personal/alter-01.jpg" width="1800" height="1350" alt="Black-and-white work from Alter" loading="lazy" decoding="async"></figure>
 </section>
