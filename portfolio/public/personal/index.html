@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Personal work by Dhaker Badri: collage, photography and visual experiments from Distinct Archives.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" sizes="32x32" href="/distinct-favicon-contrast-20261120.png">
 <link rel="stylesheet" href="/style.css">
 <title>Personal Work | Distinct Archives</title>
@@ -37,19 +37,56 @@ body.personal-page{overflow:visible;height:auto}
 .archive-link{font-size:16px;margin-top:-8px}
 @media(max-width:760px){.personal-nav{padding:14px 18px}.personal-intro{margin-bottom:48px}.book-frame{height:clamp(360px,61dvh,610px)}}
 @media(max-width:560px){.personal-grid,.personal-triple{grid-template-columns:minmax(0,1fr)}.personal-main{padding-top:36px}.personal-links{gap:10px}.personal-triple{gap:14px}}
+
+:root,html,body.personal-page{background:#000;color:#fff;color-scheme:dark}
+body.personal-page a{color:inherit}
+.personal-main{padding-top:clamp(32px,4.5vw,62px)}
+.personal-intro{margin-bottom:clamp(42px,5vw,72px)}
+.personal-intro h1{color:#fff}
+.personal-statement{color:#ddd;font-size:16px}
+[hidden]{display:none!important}
+.project-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,5.3vw,78px) clamp(15px,2.5vw,36px);align-items:start;margin-bottom:65px}
+.project-card{position:relative;min-width:0}
+.card-stage{position:relative;aspect-ratio:4/3;display:block;overflow:hidden;background:#050505}
+.card-image-link{display:flex;width:100%;height:100%;align-items:center;justify-content:center;text-decoration:none;outline-offset:4px}
+.card-image-link img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transition:opacity .18s ease}
+.card-image-link:hover img{opacity:.89}
+.card-title{font-size:clamp(16px,1.5vw,21px);font-weight:400;letter-spacing:-.025em;margin:12px 0 0;line-height:1.2}
+.card-title a{text-decoration:none}
+.card-title a:hover{text-decoration:underline}
+.slide-button{color:#fff;background:#000b;border:0;position:absolute;top:50%;transform:translateY(-50%);width:34px;height:42px;font-size:24px;display:grid;place-items:center;opacity:0;transition:opacity .15s;cursor:pointer;z-index:2}
+.slide-prev{left:0}.slide-next{right:0}.project-card:hover .slide-button,.project-card:focus-within .slide-button{opacity:1}
+.slide-button:focus-visible{outline:1px solid #fff;outline-offset:2px}
+.project-pagination{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:18px;font-size:15px;border:0;margin:clamp(44px,7vw,90px) 0 0}
+.project-pagination a{text-decoration:none}.project-pagination a:hover{text-decoration:underline}
+.project-pagination .all-link{margin-inline:auto;color:#ddd}
+.personal-series h2,.single-work h3{font-size:clamp(26px,4vw,48px);font-weight:400;letter-spacing:-.04em}
+.single-work img{width:min(100%,960px);height:auto;display:block}
+.legacy-works{display:contents}
+.personal-flow{gap:0;display:block}
+.personal-flow .personal-series{margin-bottom:clamp(45px,7vw,90px)}
+.personal-flow .personal-series:last-of-type{margin-bottom:0}
+.personal-links a,.personal-credit a{color:#ddd}
+.book-frame{background:#fff}
+.archive-link{margin:64px 0 0}
+@media(max-width:900px){.project-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 20px}}
+@media(max-width:560px){.project-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}.card-title{font-size:16px;line-height:1.1}.card-stage{aspect-ratio:1/1}.slide-button{width:28px;height:36px;font-size:19px}.project-pagination{font-size:13px}.personal-statement{font-size:15px}}
+@media(hover:none){.slide-button{opacity:1}}
+@media(prefers-reduced-motion:reduce){.card-image-link img,.slide-button{transition:none}}
 </style>
 </head>
 <body class="personal-page">
-<nav class="personal-nav" aria-label="Site navigation"><a href="/">Distinct Archives</a><a href="/">Selected work</a></nav>
+<nav class="personal-nav" aria-label="Site navigation"><a href="/">Distinct Archives</a><a href="/" id="personal-nav-link">Selected work</a></nav>
 <main class="personal-main">
 <header class="personal-intro">
 <h1>Personal Work</h1>
 <p class="personal-statement">I use collage and photography to give shape to things that pass through my head, using old printed materials, digital assets and things I make myself. I’m drawn to ordered disorder and images with a subtle message underneath. For me, mastering a medium is about expressing what’s inside truthfully.</p>
 </header>
-<div class="personal-flow">
+<div class="project-index" id="project-index" hidden aria-label="Projects"></div>
+<div class="personal-flow" id="project-content">
 <section class="personal-series" id="collage-book" aria-labelledby="collage-title">
   <div class="personal-heading"><h2 id="collage-title"><a href="#collage-book">Collage Book</a></h2><div class="personal-links"><a href="/personal/book/">Full screen</a><a href="https://www.instagram.com/p/Dgz82kDDfJA/" aria-label="Collage Book on Instagram">Instagram</a></div></div>
-  <iframe class="book-frame" src="/personal/book/?embed=1" title="Interactive 3D Collage Book" allow="fullscreen" loading="eager"></iframe>
+  <iframe class="book-frame" data-src="/personal/book/?embed=1" title="Interactive 3D Collage Book" allow="fullscreen" loading="lazy"></iframe>
 </section>
 <section class="personal-series" id="manifestations-of-the-souls" aria-labelledby="manifestations-title">
   <div class="personal-heading"><h2 id="manifestations-title"><a href="#manifestations-of-the-souls">Manifestations of the Souls</a></h2><div class="personal-links"><a href="https://www.instagram.com/p/DeHtwieDW6H/">Instagram</a></div></div>
@@ -95,26 +132,84 @@ body.personal-page{overflow:visible;height:auto}
     <figure><img src="/Distinct_Framer_Media/012/Image.png" alt="Yellow figures in a green landscape" loading="lazy" decoding="async"></figure>
   </div>
 </section>
-<div class="personal-series personal-grid" id="photo-and-type" aria-label="Individual artworks">
-  <article class="single-work" id="unknown-protagonists">
+<div class="legacy-works" id="photo-and-type" aria-label="Individual artworks">
+  <article class="single-work personal-series" id="unknown-protagonists">
     <div class="personal-heading"><h3><a href="#unknown-protagonists">Unknown Protagonists</a></h3><div class="personal-links"><a href="https://www.pinterest.com/pin/827677237815788201/">Pinterest</a></div></div>
     <img src="/personal/unknown-protagonists.webp" width="1280" height="1600" alt="White type frames a person in a sun hat" loading="lazy" decoding="async">
   </article>
-  <article class="single-work" id="the-promise">
+  <article class="single-work personal-series" id="the-promise">
     <div class="personal-heading"><h3><a href="#the-promise">The Promise</a></h3><div class="personal-links"><a href="https://www.pinterest.com/pin/336573772178851400/">Pinterest</a></div></div>
     <img src="/personal/the-promise.webp" width="1280" height="1600" alt="A red strip reading Peace Outside Wars Inside crosses a black-and-white photograph" loading="lazy" decoding="async">
   </article>
-  <article class="single-work" id="evening-at-the-beach">
+  <article class="single-work personal-series" id="evening-at-the-beach">
     <div class="personal-heading"><h3><a href="#evening-at-the-beach">Evening at the Beach</a></h3><div class="personal-links"><a href="https://www.pinterest.com/pin/827677237814870437/">Pinterest</a></div></div>
     <img src="/personal/evening-at-the-beach.webp" width="1600" height="1066" alt="Silhouettes gather on a dark beach against distant lights" loading="lazy" decoding="async">
   </article>
-  <article class="single-work" id="roots">
+  <article class="single-work personal-series" id="roots">
     <div class="personal-heading"><h3><a href="#roots">Roots</a></h3><div class="personal-links"><a href="https://www.pinterest.com/pin/827677237814193894/">Pinterest</a></div></div>
     <img src="/personal/roots.webp" width="1280" height="1280" alt="Two figures look over a black-and-white landscape under a small moon" loading="lazy" decoding="async">
   </article>
 </div>
-<div class="archive-link"><a href="/#archive">Full visual archive</a></div>
+<nav class="project-pagination" id="project-pagination" hidden aria-label="Project navigation"></nav>
+<div class="archive-link" id="archive-link"><a href="/#archive">Visual Archive</a></div>
 </div>
 </main>
+<script>
+(function(){
+ const index=document.getElementById('project-index'), intro=document.querySelector('.personal-intro'), flow=document.getElementById('project-content'), footer=document.getElementById('archive-link'), pager=document.getElementById('project-pagination'), nav=document.getElementById('personal-nav-link');
+ const data=[
+  ['collage-book','Collage Book',['/personal/book/scans/front-scan.webp','/personal/book/scans/before-zero-scan.webp','/personal/book/scans/existing-one-scan.webp','/personal/book/scans/existing-two-scan.webp','/personal/book/scans/after-one-scan.webp','/personal/book/scans/after-two-scan.webp','/personal/book/scans/after-three-green-scan.webp','/personal/book/scans/after-three-moving-scan.webp','/personal/book/scans/back-scan.webp']],
+  ['manifestations-of-the-souls','Manifestations of the Souls'],
+  ['errands-in-downtown','Errands in Downtown'],
+  ['alter','Alter'],
+  ['wake-up','Wake Up & Enjoy the Show'],
+  ['ferocite','Férocité'],
+  ['selected-experiments','Selected experiments'],
+  ['unknown-protagonists','Unknown Protagonists'],
+  ['the-promise','The Promise'],
+  ['evening-at-the-beach','Evening at the Beach'],
+  ['roots','Roots']
+ ].map(([id,title,sources])=>{const el=document.getElementById(id); return {id,title,el,images:sources||[...el.querySelectorAll('img')].map(i=>i.getAttribute('src'))}});
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const cards=new Map();
+ function makeLink(text,id,cls){const a=document.createElement('a');a.href='#'+id;a.textContent=text;if(cls)a.className=cls;return a}
+ data.forEach(project=>{
+  const card=document.createElement('article');card.className='project-card';card.id='preview-'+project.id;
+  const stage=document.createElement('div');stage.className='card-stage';
+  const a=makeLink('',project.id,'card-image-link');a.setAttribute('aria-label','Open '+project.title);
+  const photo=document.createElement('img');photo.src=project.images[0];photo.alt=project.title;photo.loading='lazy';photo.decoding='async';a.append(photo);stage.append(a);
+  let page=0,timer;
+  function show(delta){page=(page+delta+project.images.length)%project.images.length;photo.src=project.images[page];photo.alt=project.title+' — image '+(page+1);}
+  if(project.images.length>1){
+   for(const [delta,name,symbol,cls] of [[-1,'Previous image','‹','slide-prev'],[1,'Next image','›','slide-next']]){
+    const btn=document.createElement('button');btn.type='button';btn.className='slide-button '+cls;btn.textContent=symbol;btn.setAttribute('aria-label',name+' in '+project.title);btn.addEventListener('click',()=>{clearInterval(timer);show(delta)});stage.append(btn);
+   }
+   if(!reduced){card.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){clearInterval(timer);timer=setInterval(()=>show(1),2100)}});card.addEventListener('pointerleave',()=>clearInterval(timer));card.addEventListener('focusout',()=>clearInterval(timer));}
+  }
+  const title=document.createElement('h2');title.className='card-title';title.append(makeLink(project.title,project.id));
+  card.append(stage,title);index.append(card);cards.set(project.id,card);card.stopSlides=()=>clearInterval(timer);
+ });
+ function view(){
+  let key;try{key=decodeURIComponent(location.hash.slice(1))}catch{key='all'}
+  const selected=data.find(x=>x.id===key);
+  const legacy=key==='photography'?['errands-in-downtown','evening-at-the-beach','roots']:key==='photo-and-type'?['unknown-protagonists','the-promise']:null;
+  const showIndex=!selected;index.hidden=!showIndex;intro.hidden=!showIndex;
+  data.forEach(p=>p.el.hidden=showIndex||p.id!==selected.id);
+  cards.forEach((card,id)=>{card.hidden=!!legacy&&!legacy.includes(id);if(selected||card.hidden)card.stopSlides()});
+  footer.hidden=!showIndex; pager.hidden=showIndex;
+  nav.textContent=showIndex?'Selected work':'All projects';nav.href=showIndex?'/':'#all';
+  if(selected){
+   const i=data.indexOf(selected);pager.replaceChildren();
+   if(i>0)pager.append(makeLink('Previous project',data[i-1].id));else pager.append(document.createElement('span'));
+   pager.append(makeLink('All projects','all','all-link'));
+   if(i<data.length-1)pager.append(makeLink('Next project',data[i+1].id));else pager.append(document.createElement('span'));
+   const frame=selected.el.querySelector('iframe[data-src]');if(frame&&!frame.getAttribute('src'))frame.src=frame.dataset.src;
+   document.title=selected.title+' | Distinct Archives';
+  }else document.title='Personal Work | Distinct Archives';
+  window.scrollTo({top:0,behavior:'instant'});
+ }
+ window.addEventListener('hashchange',view);view();
+})();
+</script>
 </body>
 </html>
