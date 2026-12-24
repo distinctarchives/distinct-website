@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Personal work by Dhaker Badri: collage, photography and visual experiments from Distinct Archives.">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#f1f1ef">
 <link rel="icon" type="image/png" sizes="32x32" href="/distinct-favicon-contrast-20261120.png">
 <link rel="stylesheet" href="/style.css">
 <title>Personal Work | Distinct Archives</title>
@@ -38,39 +38,53 @@ body.personal-page{overflow:visible;height:auto}
 @media(max-width:760px){.personal-nav{padding:14px 18px}.personal-intro{margin-bottom:48px}.book-frame{height:clamp(360px,61dvh,610px)}}
 @media(max-width:560px){.personal-grid,.personal-triple{grid-template-columns:minmax(0,1fr)}.personal-main{padding-top:36px}.personal-links{gap:10px}.personal-triple{gap:14px}}
 
-:root,html,body.personal-page{background:#000;color:#fff;color-scheme:dark}
+
+:root,html,body.personal-page{background:#f1f1ef;color:#171717;color-scheme:light}
 body.personal-page a{color:inherit}
-.personal-main{padding-top:clamp(32px,4.5vw,62px)}
-.personal-intro{margin-bottom:clamp(42px,5vw,72px)}
-.personal-intro h1{color:#fff}
-.personal-statement{color:#ddd;font-size:16px}
+.personal-nav{padding:22px clamp(20px,3.3vw,56px);font-size:13px;letter-spacing:-.012em}
+.personal-nav a{text-decoration:none}
+.personal-nav a:hover{text-decoration:underline}
+.personal-main{width:min(100%,1680px);padding:clamp(40px,6vh,78px) clamp(20px,3.3vw,56px) 80px}
+.personal-intro{margin:0 0 clamp(70px,11vh,128px);max-width:490px}
+.personal-intro h1{font-size:15px;letter-spacing:-.025em;line-height:1.25;font-weight:400;color:inherit}
+.personal-statement{color:#343434;font-size:13px;line-height:1.35;margin:12px 0 0;max-width:53ch}
 [hidden]{display:none!important}
-.project-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,5.3vw,78px) clamp(15px,2.5vw,36px);align-items:start;margin-bottom:65px}
-.project-card{position:relative;min-width:0}
-.card-stage{position:relative;aspect-ratio:4/3;display:block;overflow:hidden;background:#050505}
-.card-image-link{display:flex;width:100%;height:100%;align-items:center;justify-content:center;text-decoration:none;outline-offset:4px}
-.card-image-link img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transition:opacity .18s ease}
-.card-image-link:hover img{opacity:.89}
-.card-title{font-size:clamp(16px,1.5vw,21px);font-weight:400;letter-spacing:-.025em;margin:12px 0 0;line-height:1.2}
+.project-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(58px,8vh,100px) clamp(28px,4vw,76px);align-items:start;margin-bottom:65px}
+.project-card{position:relative;min-width:0;display:grid;grid-template-rows:auto auto auto;align-items:start}
+.card-index{font-size:11px;line-height:1.3;letter-spacing:0;color:#454545;font-variant-numeric:tabular-nums;display:flex;justify-content:space-between}
+.card-stage{position:relative;display:block;aspect-ratio:5/4;min-height:0;background:transparent;margin:6px 0 12px}
+.card-image-link{height:100%;width:100%;display:flex;align-items:center;justify-content:center;outline-offset:3px;text-decoration:none}
+.card-image-link img{display:block;max-height:88%;max-width:86%;width:auto;height:auto;object-fit:contain;object-position:center;transition:opacity .16s ease}
+.project-card:nth-child(4n+1) .card-image-link img{max-width:66%;max-height:90%}
+.project-card:nth-child(4n+3) .card-image-link img{max-width:94%;max-height:80%}
+.project-card:nth-child(4n+4) .card-image-link img{max-width:72%;max-height:87%}
+.card-image-link:hover img{opacity:.82}
+.card-title{font-size:13px;font-weight:400;letter-spacing:-.02em;margin:0;line-height:1.25}
 .card-title a{text-decoration:none}
 .card-title a:hover{text-decoration:underline}
-.slide-button{color:#fff;background:#000b;border:0;position:absolute;top:50%;transform:translateY(-50%);width:34px;height:42px;font-size:24px;display:grid;place-items:center;opacity:0;transition:opacity .15s;cursor:pointer;z-index:2}
+.slide-button{color:#222;background:#f1f1efed;border:0;position:absolute;top:50%;transform:translateY(-50%);width:25px;height:30px;font-size:18px;display:grid;place-items:center;opacity:0;transition:opacity .15s;cursor:pointer;z-index:2}
 .slide-prev{left:0}.slide-next{right:0}.project-card:hover .slide-button,.project-card:focus-within .slide-button{opacity:1}
-.slide-button:focus-visible{outline:1px solid #fff;outline-offset:2px}
-.project-pagination{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:18px;font-size:15px;border:0;margin:clamp(44px,7vw,90px) 0 0}
+.slide-button:focus-visible{outline:1px solid #222;outline-offset:2px}
+.project-pagination{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:18px;font-size:13px;border:0;margin:clamp(44px,7vw,90px) 0 0}
 .project-pagination a{text-decoration:none}.project-pagination a:hover{text-decoration:underline}
-.project-pagination .all-link{margin-inline:auto;color:#ddd}
-.personal-series h2,.single-work h3{font-size:clamp(26px,4vw,48px);font-weight:400;letter-spacing:-.04em}
-.single-work img{width:min(100%,960px);height:auto;display:block}
+.project-pagination .all-link{margin-inline:auto;color:#555}
+.personal-series h2,.single-work h3{font-size:15px;line-height:1.3;font-weight:400;letter-spacing:-.025em}
+.personal-heading{margin-bottom:clamp(25px,5vh,64px)}
+.personal-links,.personal-credit{font-size:12px}
+.personal-links a,.personal-credit a{color:#444}
+.personal-series .personal-feature{max-width:1150px;margin-inline:auto}
+.personal-series .personal-grid{max-width:1250px;margin-inline:auto}
+.personal-narrow{max-width:850px;margin-inline:auto!important}
+.single-work img{width:min(100%,900px);max-height:84vh;object-fit:contain;height:auto;display:block;margin:0 auto}
 .legacy-works{display:contents}
 .personal-flow{gap:0;display:block}
 .personal-flow .personal-series{margin-bottom:clamp(45px,7vw,90px)}
 .personal-flow .personal-series:last-of-type{margin-bottom:0}
-.personal-links a,.personal-credit a{color:#ddd}
 .book-frame{background:#fff}
-.archive-link{margin:64px 0 0}
-@media(max-width:900px){.project-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 20px}}
-@media(max-width:560px){.project-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}.card-title{font-size:16px;line-height:1.1}.card-stage{aspect-ratio:1/1}.slide-button{width:28px;height:36px;font-size:19px}.project-pagination{font-size:13px}.personal-statement{font-size:15px}}
+.archive-link{font-size:12px;margin:64px 0 0}
+@media(min-width:1700px){.project-index{gap:90px 90px}}
+@media(max-width:1000px){.project-index{grid-template-columns:repeat(3,minmax(0,1fr));gap:52px 30px}}
+@media(max-width:650px){.project-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 24px}.personal-nav{padding:17px 18px;font-size:12px}.personal-main{padding:36px 18px 60px}.personal-intro{margin-bottom:62px}.card-index{font-size:10px}.card-title{font-size:12px}.card-stage{aspect-ratio:4/5;margin:3px 0 8px}.card-image-link img,.project-card:nth-child(n) .card-image-link img{max-width:86%;max-height:80%}.slide-button{width:22px;height:28px;font-size:18px}.personal-statement{font-size:13px}.project-pagination{font-size:12px}.personal-heading{margin-bottom:24px}}
 @media(hover:none){.slide-button{opacity:1}}
 @media(prefers-reduced-motion:reduce){.card-image-link img,.slide-button{transition:none}}
 </style>
@@ -173,13 +187,14 @@ body.personal-page a{color:inherit}
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  const cards=new Map();
  function makeLink(text,id,cls){const a=document.createElement('a');a.href='#'+id;a.textContent=text;if(cls)a.className=cls;return a}
- data.forEach(project=>{
+ data.forEach((project, i)=>{
   const card=document.createElement('article');card.className='project-card';card.id='preview-'+project.id;
   const stage=document.createElement('div');stage.className='card-stage';
   const a=makeLink('',project.id,'card-image-link');a.setAttribute('aria-label','Open '+project.title);
   const photo=document.createElement('img');photo.src=project.images[0];photo.alt=project.title;photo.loading='lazy';photo.decoding='async';a.append(photo);stage.append(a);
+  const indexLabel=document.createElement('div');indexLabel.className='card-index';const projectNumber=document.createElement('span');projectNumber.textContent=String(i+1).padStart(2,'0')+'.';const imageNumber=document.createElement('span');imageNumber.textContent=project.images.length>1?'01 / '+String(project.images.length).padStart(2,'0'):'';indexLabel.append(projectNumber,imageNumber);
   let page=0,timer;
-  function show(delta){page=(page+delta+project.images.length)%project.images.length;photo.src=project.images[page];photo.alt=project.title+' — image '+(page+1);}
+  function show(delta){page=(page+delta+project.images.length)%project.images.length;photo.src=project.images[page];photo.alt=project.title+' — image '+(page+1);imageNumber.textContent=String(page+1).padStart(2,'0')+' / '+String(project.images.length).padStart(2,'0');}
   if(project.images.length>1){
    for(const [delta,name,symbol,cls] of [[-1,'Previous image','‹','slide-prev'],[1,'Next image','›','slide-next']]){
     const btn=document.createElement('button');btn.type='button';btn.className='slide-button '+cls;btn.textContent=symbol;btn.setAttribute('aria-label',name+' in '+project.title);btn.addEventListener('click',()=>{clearInterval(timer);show(delta)});stage.append(btn);
@@ -187,7 +202,7 @@ body.personal-page a{color:inherit}
    if(!reduced){card.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){clearInterval(timer);timer=setInterval(()=>show(1),2100)}});card.addEventListener('pointerleave',()=>clearInterval(timer));card.addEventListener('focusout',()=>clearInterval(timer));}
   }
   const title=document.createElement('h2');title.className='card-title';title.append(makeLink(project.title,project.id));
-  card.append(stage,title);index.append(card);cards.set(project.id,card);card.stopSlides=()=>clearInterval(timer);
+  card.append(indexLabel,stage,title);index.append(card);cards.set(project.id,card);card.stopSlides=()=>clearInterval(timer);
  });
  function view(){
   let key;try{key=decodeURIComponent(location.hash.slice(1))}catch{key='all'}
