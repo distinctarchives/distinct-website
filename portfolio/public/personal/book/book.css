@@ -1,0 +1,38 @@
+:root{font-family:Arial,Helvetica,sans-serif;background:#121211;color:#e6e3de;color-scheme:dark;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:flex;flex-direction:column;background:#121211}
+header{display:flex;justify-content:space-between;padding:23px clamp(16px,4vw,52px);font-size:14px;color:#aaa7a1}a{color:#e6e3de;text-decoration:none}a:hover{text-decoration:underline}
+main{flex:1;width:100%;max-width:1600px;margin:auto;padding:0 clamp(16px,4vw,52px)}
+.intro{padding:12px 0 12px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+h1{font-size:clamp(22px,3vw,34px);letter-spacing:-.04em;font-weight:500;margin:0}.intro p{font-size:13px;color:#aaa7a1;margin:0;text-align:right}
+.stage{position:relative;height:clamp(380px,65vh,820px);background:radial-gradient(ellipse at 52% 47%,#302e2b 0%,#1d1c1a 60%,#151513 100%);overflow:hidden}
+#scene{width:100%;height:100%;display:block;outline:none;cursor:grab;touch-action:none}#scene:active{cursor:grabbing}#scene:focus-visible{outline:1px solid #eee;outline-offset:-2px}
+.stage-label{position:absolute;bottom:17px;left:17px;color:#99958b;font-size:10px;letter-spacing:.12em;pointer-events:none}.reset{position:absolute;top:12px;right:12px;font-size:13px;background:#141413c0;padding:9px 12px}
+.loading{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;color:#aaa}.loading[hidden]{display:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:10px 0;cursor:pointer}button:hover:not(:disabled){color:white;text-decoration:underline}button:disabled{opacity:.28;cursor:default}button:focus-visible{outline:1px solid #ddd;outline-offset:3px}
+.controls{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;margin-top:8px;font-size:14px}.controls button:first-child{text-align:left}.controls button:last-child{text-align:right}.controls span{text-align:center;color:#c8c3b7}.instructions{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#96918a;font-size:13px}.instructions button{white-space:nowrap;color:#ccc}footer{padding:20px clamp(16px,4vw,52px);color:#77736d;font-size:12px}
+dialog{border:0;background:#1b1b1a;color:#eee;width:min(1100px,94vw);max-height:94vh;padding:0}dialog::backdrop{background:#080808e9}.detailbar{display:flex;position:sticky;top:0;background:#1b1b1a;justify-content:space-between;align-items:center;padding:8px 22px}.detailbody{display:flex;gap:12px;padding:12px}.detailbody img{display:block;width:calc(50% - 6px);height:auto;object-fit:contain;align-self:start}#fallback img{max-width:48%}
+@media(max-width:600px){header{padding:18px 16px;font-size:13px}.intro{align-items:end}.intro p{font-size:12px;max-width:46%}.stage{height:60dvh;min-height:340px}.instructions{align-items:baseline;line-height:1.5}.detailbody{display:block}.detailbody img{width:100%;margin-bottom:12px}.stage-label{font-size:9px}}
+
+.detailbody,#fallback{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.detailbody figure,#fallback figure{margin:0;min-width:0}.detailbody img,#fallback img{width:100%;max-width:100%;height:auto;display:block;object-fit:contain}.detailbody figcaption,#fallback figcaption{font-size:12px;color:#aaa;padding:5px 0 10px}#fallback[hidden]{display:none}#fallback>p{grid-column:1/-1}@media(max-width:600px){.detailbody,#fallback{grid-template-columns:1fr}.detailbody img{margin:0}}
+
+/* Paper-white, artwork-first reading experience. */
+:root{background:white;color:#161616;color-scheme:light}body{background:white}
+header,.intro p,.instructions,footer{color:#777}a{color:#1a1a1a}
+main{max-width:1600px;padding-inline:clamp(12px,2.5vw,40px)}
+.stage{height:clamp(420px,73vh,1000px);background:#fff}
+.reset{background:#fff;color:#252525}
+button:hover:not(:disabled){color:#000}button:focus-visible{outline-color:#222}
+#scene:focus-visible{outline-color:#888}
+.controls span{color:#333}.instructions button{color:#333}
+dialog{background:#fff;color:#181818;width:min(1240px,96vw);max-height:96vh}
+dialog::backdrop{background:#fffE}.detailbar{background:#fff;padding:12px 20px;color:#444}
+.detailbody,#fallback{grid-template-columns:1fr;gap:24px;padding:20px}
+.detailbody figure,#fallback figure{width:100%;max-width:1100px;margin:0 auto}
+.detailbody figure:first-child,.detailbody figure:last-child,#fallback figure:first-of-type,#fallback figure:last-child{max-width:475px}
+.detailbody img,#fallback img{width:100%;height:auto;max-width:100%;max-height:unset}
+.detailbody figcaption,#fallback figcaption{color:#666}
+footer{padding-block:12px}.stage-label{display:none}
+@media(max-width:600px){.stage{height:63dvh;min-height:330px}.detailbody,#fallback{padding:8px;gap:16px}}
+
+/* Seamless inclusion on Distinct Archives’ personal-work page. */
+.embed,.embed body{height:100%;min-height:0;overflow:hidden}.embed body>header,.embed .intro{display:none}.embed main{height:100%;width:100%;max-width:none;margin:0;padding:0;display:flex;flex-direction:column}.embed .reader{height:100%;min-height:0;display:flex;flex-direction:column}.embed .stage{flex:1;height:auto;min-height:0}.embed .controls{margin-top:0;flex:none}.embed .instructions{justify-content:center;flex:none}.embed .instructions button{padding:3px 0 6px}.embed .reset{top:6px;right:4px}.embed .stage-label{display:none}.embed .controls button,.embed .instructions button{font-size:14px}.embed .stage{background:#fff}.embed .controls span{color:#555}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Personal work by Dhaker Badri: collage and photography from Distinct Archives.">
+<meta name="description" content="Personal work by Dhaker Badri: collage, photography and visual experiments from Distinct Archives.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" sizes="32x32" href="/distinct-favicon-contrast-20261120.png">
 <link rel="stylesheet" href="/style.css">
@@ -11,87 +11,109 @@
 <style>
 body.personal-page{overflow:visible;height:auto}
 .personal-nav{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:17px clamp(19px,3.5vw,65px);font-size:14px}
-.personal-intro{margin-bottom:clamp(36px,4.5vw,64px)}
-.personal-intro h1{font-size:clamp(34px,6vw,76px)}
-.personal-statement{max-width:63ch;margin:14px 0 0;font-size:clamp(14px,1.1vw,16px);line-height:1.5}
-.personal-statement p{margin:0}
-.personal-statement p+p{margin-top:.65em}
-.personal-index{margin-top:18px;display:flex;flex-wrap:wrap;gap:.5em 1.35em;font-size:14px}
-.personal-flow{width:min(86%,1300px);display:grid;gap:clamp(68px,11vw,150px)}
-.personal-series{scroll-margin-top:24px;min-width:0}
-.personal-series h2{font-size:clamp(22px,2.9vw,36px);margin:0}
-.personal-caption{font-size:clamp(13px,1.05vw,15px);line-height:1.45;max-width:64ch;margin:0 0 clamp(14px,2vw,24px)}
+.personal-main{width:min(100%,1470px);margin:0 auto;padding:clamp(35px,5vw,72px) clamp(18px,4vw,65px) 80px}
+.personal-intro{margin-bottom:clamp(50px,6vw,90px)}
+.personal-intro h1{font-size:clamp(35px,5.4vw,74px)}
+.personal-statement{max-width:65ch;margin:18px 0 0;font-size:16px;line-height:1.5}
+.personal-flow{display:grid;gap:clamp(72px,10vw,135px)}
+.personal-series{scroll-margin-top:22px;min-width:0}
+.personal-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;margin:0 0 16px}
+.personal-heading h2{font-size:clamp(22px,2.3vw,32px);letter-spacing:-.035em;margin:0}
+.personal-heading h2 a,.single-work h3 a{text-decoration:none}
+.personal-heading h2 a:hover,.single-work h3 a:hover{text-decoration:underline}
+.personal-links{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
+.personal-credit{font-size:14px;margin:0 0 14px}
 .personal-series figure{margin:0;min-width:0}
 .personal-series img{display:block;width:100%;height:auto}
-.personal-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.5vw,23px);align-items:start}
-.personal-photo-series{scroll-margin-top:24px;margin-bottom:clamp(36px,5vw,72px)}
-.personal-photo-series h3{font-size:clamp(18px,1.8vw,24px);margin:0}
-.personal-errands figure+figure{width:68%;margin-top:clamp(12px,2vw,29px)}
-.personal-alter h2{font-size:clamp(18px,1.8vw,24px)}
-.personal-alter figure{width:min(100%,700px)}
-.personal-manifestations .personal-pair{margin-top:clamp(10px,1.5vw,23px)}
-.personal-project-heading{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:14px;row-gap:4px;margin:0 0 10px}
-.personal-project-links{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;font-size:13px;line-height:1.45}
-.personal-pin-work>.personal-project-heading{margin-bottom:clamp(14px,2vw,26px)}
-.personal-pin-work figcaption{font-size:14px;line-height:1.4;margin-top:8px}
-.personal-photo-pair{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
-@media(max-width:760px){.personal-nav{padding:14px 18px}.personal-flow{width:100%}}
-@media(max-width:560px){.personal-pair{grid-template-columns:minmax(0,1fr)}.personal-errands figure+figure{width:83%}}
+.personal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.3vw,20px);align-items:start}
+.personal-triple{grid-template-columns:repeat(3,minmax(0,1fr))}
+.personal-feature{margin-bottom:clamp(10px,1.3vw,20px)!important}
+.book-frame{display:block;width:100%;height:clamp(430px,74vh,870px);border:0;background:white}
+.single-work{scroll-margin-top:22px}
+.single-work .personal-heading{margin-top:0;margin-bottom:12px}
+.single-work h3{font-weight:400;font-size:clamp(18px,2vw,24px);margin:0}
+.personal-narrow{max-width:850px}
+.legacy-anchor{display:block;position:relative;top:-20px;visibility:hidden;height:0}
+.archive-link{font-size:16px;margin-top:-8px}
+@media(max-width:760px){.personal-nav{padding:14px 18px}.personal-intro{margin-bottom:48px}.book-frame{height:clamp(360px,61dvh,610px)}}
+@media(max-width:560px){.personal-grid,.personal-triple{grid-template-columns:minmax(0,1fr)}.personal-main{padding-top:36px}.personal-links{gap:10px}.personal-triple{gap:14px}}
 </style>
 </head>
 <body class="personal-page">
 <nav class="personal-nav" aria-label="Site navigation"><a href="/">Distinct Archives</a><a href="/">Selected work</a></nav>
-<main class="overlay-content">
-<header class="personal-intro"><h1>Personal Work</h1>
-<div class="personal-statement">
-<p>I use collage and photography to give shape to the things that pass through my head, using old printed materials, digital assets, and things I make myself.</p>
-<p>I’m a self-taught designer. What drew me to design was a love of ordered disorder and of images with a subtle message underneath. That still shapes my photography and collages. For me, mastering a medium is about expressing what’s inside truthfully, not making the medium itself perfect.</p>
-</div>
-<nav class="personal-index" aria-label="Personal work index"><a href="#collage-book">Collage Book</a><a href="#manifestations-of-the-souls">Manifestations of the Souls</a><a href="#photography">Photography</a><a href="#photo-and-type">Photo &amp; Type</a></nav>
+<main class="personal-main">
+<header class="personal-intro">
+<h1>Personal Work</h1>
+<p class="personal-statement">I use collage and photography to give shape to things that pass through my head, using old printed materials, digital assets and things I make myself. I’m drawn to ordered disorder and images with a subtle message underneath. For me, mastering a medium is about expressing what’s inside truthfully.</p>
 </header>
 <div class="personal-flow">
 <section class="personal-series" id="collage-book" aria-labelledby="collage-title">
-<div class="personal-project-heading"><h2 id="collage-title">Collage Book</h2><span class="personal-project-links"><a href="#collage-book" aria-label="Direct link to Collage Book">Direct link</a><a href="https://www.instagram.com/p/Dgz82kDDfJA/" aria-label="See Collage Book on Instagram">Instagram</a></span></div>
-<p class="personal-caption">I keep a collage diary to give a jumble of thoughts some shape. These two pages use materials from Bachir Tayachi and secondhand books.</p>
-<div class="personal-pair">
-<figure><img src="/personal/collage-book-01.jpg" width="1440" height="1800" alt="First mixed-media page from the collage book" decoding="async"></figure>
-<figure><img src="/personal/collage-book-02.jpg" width="1440" height="1800" alt="Second mixed-media page from the collage book" decoding="async"></figure>
-</div>
+  <div class="personal-heading"><h2 id="collage-title"><a href="#collage-book">Collage Book</a></h2><div class="personal-links"><a href="/personal/book/">Full screen</a><a href="https://www.instagram.com/p/Dgz82kDDfJA/" aria-label="Collage Book on Instagram">Instagram</a></div></div>
+  <iframe class="book-frame" src="/personal/book/?embed=1" title="Interactive 3D Collage Book" allow="fullscreen" loading="eager"></iframe>
 </section>
-<section class="personal-series personal-manifestations" id="manifestations-of-the-souls" aria-labelledby="manifestations-title">
-<div class="personal-project-heading"><h2 id="manifestations-title">Manifestations of the Souls</h2><span class="personal-project-links"><a href="#manifestations-of-the-souls" aria-label="Direct link to Manifestations of the Souls">Direct link</a><a href="https://www.instagram.com/p/DeHtwieDW6H/" aria-label="See Manifestations of the Souls on Instagram">Instagram</a></span></div>
-<p class="personal-caption">I’m working with posture and gesture to explore how dreams and fears shape the human form. This is an ongoing series. Made with help from <a href="https://www.instagram.com/nourrekik7/">@nourrekik7</a>.</p>
-<figure><img src="/personal/manifestations-of-the-souls-01.jpg" width="1800" height="1200" alt="A figure seated among rocks beside the water" loading="lazy" decoding="async"></figure>
-<div class="personal-pair">
-<figure><img src="/personal/manifestations-of-the-souls-02.jpg" width="1800" height="1200" alt="A black-and-white silhouette with arms raised" loading="lazy" decoding="async"></figure>
-<figure><img src="/personal/manifestations-of-the-souls-03.jpg" width="1800" height="1200" alt="A black-and-white portrait with both hands raised to the face" loading="lazy" decoding="async"></figure>
-</div>
+<section class="personal-series" id="manifestations-of-the-souls" aria-labelledby="manifestations-title">
+  <div class="personal-heading"><h2 id="manifestations-title"><a href="#manifestations-of-the-souls">Manifestations of the Souls</a></h2><div class="personal-links"><a href="https://www.instagram.com/p/DeHtwieDW6H/">Instagram</a></div></div>
+  <p class="personal-credit">Ongoing series, made with help from <a href="https://www.instagram.com/nourrekik7/">@nourrekik7</a>.</p>
+  <figure class="personal-feature"><img src="/personal/manifestations-of-the-souls-01.jpg" width="1800" height="1200" alt="A figure seated among rocks beside the water" loading="lazy" decoding="async"></figure>
+  <div class="personal-grid">
+    <figure><img src="/personal/manifestations-of-the-souls-02.jpg" width="1800" height="1200" alt="A black-and-white silhouette with arms raised" loading="lazy" decoding="async"></figure>
+    <figure><img src="/personal/manifestations-of-the-souls-03.jpg" width="1800" height="1200" alt="A black-and-white portrait with hands raised to the face" loading="lazy" decoding="async"></figure>
+  </div>
 </section>
-<section class="personal-series personal-pin-work" id="photography" aria-labelledby="photography-title">
-<div class="personal-project-heading"><h2 id="photography-title">Photography</h2><span class="personal-project-links"><a href="#photography" aria-label="Direct link to Photography">Direct link</a></span></div>
-<div class="personal-photo-series personal-errands" id="errands-in-downtown" aria-labelledby="errands-title">
-<div class="personal-project-heading"><h3 id="errands-title">Errands in Downtown</h3><span class="personal-project-links"><a href="#errands-in-downtown" aria-label="Direct link to Errands in Downtown">Direct link</a><a href="https://www.instagram.com/p/DePfhGyjSa9/" aria-label="See Errands in Downtown on Instagram">Instagram</a></span></div>
-<p class="personal-caption">Two photographs of everyday details in downtown Tunis.</p>
-<figure><img src="/personal/errands-in-downtown-01.jpg" width="1800" height="1013" alt="First street photograph from Errands in Downtown, Tunis" loading="lazy" decoding="async"></figure>
-<figure><img src="/personal/errands-in-downtown-02.jpg" width="1800" height="1013" alt="Second street photograph from Errands in Downtown, Tunis" loading="lazy" decoding="async"></figure>
-</div>
-<div class="personal-pair personal-photo-pair">
-<figure><img src="/personal/evening-at-the-beach.webp" width="1600" height="1066" alt="Silhouettes gather on a dark beach against distant lights." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/827677237814870437/">Out-of-focus Evening at the Beach</a></figcaption></figure>
-<figure><img src="/personal/roots.webp" width="1280" height="1280" alt="Two figures look over a black-and-white landscape under a small moon." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/827677237814193894/">Roots on the iPhone 12</a></figcaption></figure>
-</div>
+<section class="personal-series" id="errands-in-downtown" aria-labelledby="errands-title">
+  <span class="legacy-anchor" id="photography"></span>
+  <div class="personal-heading"><h2 id="errands-title"><a href="#errands-in-downtown">Errands in Downtown</a></h2><div class="personal-links"><a href="https://www.instagram.com/p/DePfhGyjSa9/">Instagram</a></div></div>
+  <div class="personal-grid">
+    <figure><img src="/personal/errands-in-downtown-01.jpg" width="1800" height="1013" alt="Street photograph from downtown Tunis" loading="lazy" decoding="async"></figure>
+    <figure><img src="/personal/errands-in-downtown-02.jpg" width="1800" height="1013" alt="Second street photograph from downtown Tunis" loading="lazy" decoding="async"></figure>
+  </div>
 </section>
-<section class="personal-series personal-pin-work" id="photo-and-type" aria-labelledby="photo-and-type-title">
-<div class="personal-project-heading"><h2 id="photo-and-type-title">Photo &amp; Type</h2><span class="personal-project-links"><a href="#photo-and-type" aria-label="Direct link to Photo &amp; Type">Direct link</a></span></div>
-<div class="personal-pair ">
-<figure><img src="/personal/unknown-protagonists.webp" width="1280" height="1600" alt="White display type frames a person in a sun hat against a blue sky." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/827677237815788201/">Unknown Protagonists</a></figcaption></figure>
-<figure><img src="/personal/the-promise.webp" width="1280" height="1600" alt="A red strip reading “Peace Outside Wars Inside” crosses a black-and-white photograph." loading="lazy" decoding="async"><figcaption><a href="https://www.pinterest.com/pin/336573772178851400/">The Promise</a></figcaption></figure>
+<section class="personal-series" id="alter" aria-labelledby="alter-title">
+  <div class="personal-heading"><h2 id="alter-title"><a href="#alter">Alter</a></h2><div class="personal-links"><a href="https://www.instagram.com/p/Dgk2CmyDZbE/">Instagram</a></div></div>
+  <figure class="personal-narrow"><img src="/personal/alter-01.jpg" width="1800" height="1350" alt="Black-and-white work from Alter" loading="lazy" decoding="async"></figure>
+</section>
+<section class="personal-series" id="wake-up" aria-labelledby="wake-title">
+  <div class="personal-heading"><h2 id="wake-title"><a href="#wake-up">Wake Up &amp; Enjoy the Show</a></h2><div class="personal-links"><a href="/#archive">Archive</a></div></div>
+  <div class="personal-grid personal-triple">
+    <figure><img src="/Distinct_Framer_Media/036/Image.png" width="1000" height="1500" alt="Wake Up and Enjoy the Show, red and photographic composition" loading="lazy" decoding="async"></figure>
+    <figure><img src="/Distinct_Framer_Media/035/Image.png" width="1000" height="1500" alt="Wake Up and Enjoy the Show, yellow typography over a crowd" loading="lazy" decoding="async"></figure>
+    <figure><img src="/Distinct_Framer_Media/034/Image.png" width="1000" height="1500" alt="Wake Up and Enjoy the Show, repeated upward arrows" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+<section class="personal-series" id="ferocite" aria-labelledby="ferocite-title">
+  <div class="personal-heading"><h2 id="ferocite-title"><a href="#ferocite">Férocité</a></h2><div class="personal-links"><a href="/#archive">Archive</a></div></div>
+  <div class="personal-grid">
+    <figure><img src="/Distinct_Framer_Media/006/Image.png" alt="Férocité, first photographic and typographic composition" loading="lazy" decoding="async"></figure>
+    <figure><img src="/Distinct_Framer_Media/005/Image.png" alt="Férocité, second photographic and typographic composition" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+<section class="personal-series" id="selected-experiments" aria-labelledby="experiments-title">
+  <div class="personal-heading"><h2 id="experiments-title"><a href="#selected-experiments">Selected experiments</a></h2><div class="personal-links"><a href="/#archive">Archive</a></div></div>
+  <div class="personal-grid personal-triple">
+    <figure><img src="/Distinct_Framer_Media/014/Image.png" alt="Yellow silhouette against a blue field" loading="lazy" decoding="async"></figure>
+    <figure><img src="/Distinct_Framer_Media/013/Image.png" alt="Yellow figure in a dark landscape" loading="lazy" decoding="async"></figure>
+    <figure><img src="/Distinct_Framer_Media/012/Image.png" alt="Yellow figures in a green landscape" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+<div class="personal-series personal-grid" id="photo-and-type" aria-label="Individual artworks">
+  <article class="single-work" id="unknown-protagonists">
+    <div class="personal-heading"><h3><a href="#unknown-protagonists">Unknown Protagonists</a></h3><div class="personal-links"><a href="https://www.pinterest.com/pin/827677237815788201/">Pinterest</a></div></div>
+    <img src="/personal/unknown-protagonists.webp" width="1280" height="1600" alt="White type frames a person in a sun hat" loading="lazy" decoding="async">
+  </article>
+  <article class="single-work" id="the-promise">
+    <div class="personal-heading"><h3><a href="#the-promise">The Promise</a></h3><div class="personal-links"><a href="https://www.pinterest.com/pin/336573772178851400/">Pinterest</a></div></div>
+    <img src="/personal/the-promise.webp" width="1280" height="1600" alt="A red strip reading Peace Outside Wars Inside crosses a black-and-white photograph" loading="lazy" decoding="async">
+  </article>
+  <article class="single-work" id="evening-at-the-beach">
+    <div class="personal-heading"><h3><a href="#evening-at-the-beach">Evening at the Beach</a></h3><div class="personal-links"><a href="https://www.pinterest.com/pin/827677237814870437/">Pinterest</a></div></div>
+    <img src="/personal/evening-at-the-beach.webp" width="1600" height="1066" alt="Silhouettes gather on a dark beach against distant lights" loading="lazy" decoding="async">
+  </article>
+  <article class="single-work" id="roots">
+    <div class="personal-heading"><h3><a href="#roots">Roots</a></h3><div class="personal-links"><a href="https://www.pinterest.com/pin/827677237814193894/">Pinterest</a></div></div>
+    <img src="/personal/roots.webp" width="1280" height="1280" alt="Two figures look over a black-and-white landscape under a small moon" loading="lazy" decoding="async">
+  </article>
 </div>
-</section>
-<section class="personal-series personal-alter" id="alter" aria-labelledby="alter-title">
-<div class="personal-project-heading"><h2 id="alter-title">Alter</h2><span class="personal-project-links"><a href="#alter" aria-label="Direct link to Alter">Direct link</a><a href="https://www.instagram.com/p/Dgk2CmyDZbE/" aria-label="See Alter on Instagram">Instagram</a></span></div>
-<p class="personal-caption">One work from the black-and-white series.</p>
-<figure><img src="/personal/alter-01.jpg" width="1800" height="1350" alt="Black-and-white work from Alter" loading="lazy" decoding="async"></figure>
-</section>
+<div class="archive-link"><a href="/#archive">Full visual archive</a></div>
 </div>
 </main>
 </body>
